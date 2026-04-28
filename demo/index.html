@@ -1,0 +1,25 @@
+<html>
+<body>
+
+<input id="username">
+<input id="password">
+<button id="loginBtn" onclick="login()">Login</button>
+
+<p id="result"></p>
+
+<script>
+
+function login() {
+    let u = document.getElementById("username").value;
+    let p = document.getElementById("password").value;
+
+    if(u=="admin" && p=="1234"){
+        document.getElementById("result").innerText="Login Success";
+    } else {
+        document.getElementById("result").innerText="Login Failed";
+    }
+}
+</script>
+
+</body>
+</html>
